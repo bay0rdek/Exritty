@@ -6,7 +6,7 @@
 
 <p align="center">
   <img alt="Exritty - Feature-Expanded Alacritty Fork"
-       src="https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png">
+      <img alt="2026-11-30_22-20-43" src="https://github.com/user-attachments/assets/4c20423e-e7a2-45aa-90c4-39c905e257ec" />
 </p>
 
 ## About
