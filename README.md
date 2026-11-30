@@ -1,5 +1,5 @@
 <p align="center">
-   <img width="128" height="128" alt="Exritty Logo" src="https://github.com/user-attachments/assets/28ce7a81-9878-49cd-9458-0d3784850d27" />
+   <img width="256" height="256" alt="Exritty-Logo-Github" src="https://github.com/user-attachments/assets/88209989-9bdc-4874-b4f8-5c54cd010956" />
 
 </p>
 
