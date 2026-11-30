@@ -1,5 +1,5 @@
 <p align="center">
-   <img width="200" alt="Exritty-Logo-Github" src="https://github.com/user-attachments/assets/88209989-9bdc-4874-b4f8-5c54cd010956" />
+   <img width="230" alt="Exritty-Logo-Github" src="https://github.com/user-attachments/assets/88209989-9bdc-4874-b4f8-5c54cd010956" />
 </p>
 
 <h1 align="center">Exritty — Feature-Expanded Alacritty Fork.</h1>
